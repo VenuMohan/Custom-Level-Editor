@@ -1,0 +1,21 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# Build outputs
+Build/
+*.VC.db
+*.suo
+*.opendb
+*.ipch
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.sln
+*.xcodeproj
